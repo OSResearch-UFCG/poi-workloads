@@ -1,0 +1,12 @@
+[submodule "backends/cpu-bound"]
+	path = backends/cpu-bound
+	url = https://github.com/OSResearch-UFCG/cpu-bound-backend.git
+[submodule "backends/io-bound"]
+	path = backends/io-bound
+	url = https://github.com/OSResearch-UFCG/io-bound-backend.git
+[submodule "backends/memory-bound"]
+	path = backends/memory-bound
+	url = https://github.com/OSResearch-UFCG/memory-bound-backend.git
+[submodule "infra"]
+	path = infra
+	url = https://github.com/OSResearch-UFCG/poi-infra-artifacts.git
