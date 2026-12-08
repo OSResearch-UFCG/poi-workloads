@@ -1,4 +1,0 @@
-NAME                            READY   STATUS    RESTARTS   AGE    IP            NODE       NOMINATED NODE   READINESS GATES
-cpu-bound-5968cb68d9-9z4jh      1/1     Running   0          131m   10.244.0.48   minikube   <none>           <none>
-io-bound-849f887bc9-mdjh7       1/1     Running   0          37m    10.244.0.63   minikube   <none>           <none>
-memory-bound-59d467cb58-ch66f   1/1     Running   0          16m    10.244.0.64   minikube   <none>           <none>

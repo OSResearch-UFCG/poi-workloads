@@ -1,2 +1,0 @@
-NAME                            READY   STATUS    RESTARTS   AGE     IP            NODE       NOMINATED NODE   READINESS GATES
-memory-bound-8467779744-s8pk4   1/1     Running   0          4m33s   10.244.0.82   minikube   <none>           <none>
