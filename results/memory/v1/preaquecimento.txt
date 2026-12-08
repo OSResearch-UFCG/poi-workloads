@@ -1,0 +1,31 @@
+time="2026-12-08T20:14:02Z" level=warning msg="Request Failed" error="Get \"http://192.168.49.2:30083/?mb=200\": dial tcp 192.168.49.2:30083: connect: connection refused"
+time="2026-12-08T20:16:02Z" level=warning msg="Request Failed" error="Get \"http://192.168.49.2:30083/?mb=200\": dial tcp 192.168.49.2:30083: connect: connection refused"
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 169    0.703361/s
+    checks_succeeded...: 98.81% 167 out of 169
+    checks_failed......: 1.18%  2 out of 169
+
+    ✗ status 200
+      ↳  98% — ✓ 167 / ✗ 2
+
+    HTTP
+    http_req_duration..............: avg=463.61ms min=0s       med=352.78ms max=846.34ms p(90)=741.45ms p(95)=779.05ms
+      { expected_response:true }...: avg=469.16ms min=250.43ms med=352.93ms max=846.34ms p(90)=741.89ms p(95)=779.94ms
+    http_req_failed................: 1.18% 2 out of 169
+    http_reqs......................: 169   0.703361/s
+
+    EXECUTION
+    iteration_duration.............: avg=465.15ms min=1.29ms   med=354.09ms max=848.05ms p(90)=743.26ms p(95)=780.83ms
+    iterations.....................: 169   0.703361/s
+    vus............................: 0     min=0        max=1 
+    vus_max........................: 50    min=50       max=50
+
+    NETWORK
+    data_received..................: 27 kB 111 B/s
+    data_sent......................: 14 kB 56 B/s
+
+
+
